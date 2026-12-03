@@ -1,0 +1,19 @@
+# Image VM / file besar (simpan di luar repo, mis. flashdisk/Drive)
+*.qcow2
+*.vdi
+*.vmdk
+*.iso
+*.ova
+*.vbox
+
+# Kunci privat & secret (JANGAN pernah di-commit)
+id_ed25519
+id_rsa
+*.pem
+*.key
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
